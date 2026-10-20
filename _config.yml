@@ -27,7 +27,7 @@ author:
   location         : "Beijing, China"
   employer         :
   pubmed           : 
-  googlescholar    : # TODO: Google Scholar 主页链接
+  googlescholar    : "https://scholar.google.com/citations?user=L5caQEcAAAAJ&hl=zh-CN"
   email            : "Liusk@buaa.edu.cn"
   researchgate     :  # e.g., "https://www.researchgate.net/profile/yourprofile"
   uri              :

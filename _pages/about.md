@@ -10,14 +10,25 @@ redirect_from:
 
 <span class='anchor' id='about-me'></span>
 
-I'm **Shukai Liu (刘书恺)**, also known as **Shark Liu**, a Ph.D. student at the [School of Computer Science and Engineering](https://scse.buaa.edu.cn/), [Beihang University](https://www.buaa.edu.cn/), advised by Prof. **Bo Jiang** and Prof. **Jian Yang**. I joined Beihang in 2024 as a master's student under Prof. **Zhoujun Li** and transferred to the Ph.D. program in 2025. Before that, I received my B.E. in Computer Science and Technology from [Beijing University of Posts and Telecommunications](https://www.bupt.edu.cn/) in 2024 (GPA 3.83/4.00, ranked 14/442).
+I'm **Shukai Liu (刘书恺)**, also known as **Shark Liu**, a Ph.D. student at [Beihang University](https://www.buaa.edu.cn/), advised by Prof. **Bo Jiang** and Prof. **Jian Yang**.
 
-My research focuses on **code large language models** and **software engineering (SWE) agents**, including:
-- **Scalable SWE data**: executable multilingual SWE environments, trajectory distillation and trajectory selection (SWE-Crafter, SWE-Slim);
-- **Agent training**: context management for long-horizon agents and harness-invariant agent training (CaT, HINT);
-- **Code evaluation**: multilingual benchmarks for code generation and debugging (McEval, MdEval).
+My research focuses on **code large language models** and **software engineering (SWE) agents**, spanning scalable SWE data, long-horizon agent training, and multilingual code evaluation. At **IQuest Research**, I work on SWE evaluation, data and post-training as a core contributor to [IQuest-Coder-V1](https://arxiv.org/abs/2603.16733) and [IQuest-Q1](https://huggingface.co/IQuestLab/IQuest-Q1).
 
-I am also a core contributor to [IQuest-Coder-V1](https://arxiv.org/abs/2603.16733) and [IQuest-Q1](https://huggingface.co/IQuestLab/IQuest-Q1) at IQuest Research, where I work on SWE-oriented evaluation, data and post-training. Feel free to reach out via [email](mailto:Liusk@buaa.edu.cn) for collaboration or discussion.
+Feel free to reach out via [email](mailto:Liusk@buaa.edu.cn) for collaboration or discussion.
+
+
+# Selected Research
+
+- **SWE-Crafter** · *NeurIPS 2026*<br>
+  Scaling executable multilingual SWE data with meta-skill agents.
+
+- **Context as a Tool (CaT)** · *Findings of ACL 2026*<br>
+  Context management for long-horizon SWE agents.<br>
+  [[paper](https://aclanthology.org/2026.findings-acl.1032/)] [[arXiv](https://arxiv.org/abs/2512.22087)]
+
+- **McEval & MdEval** · *ICLR 2025 / Findings of ACL 2026*<br>
+  Massively multilingual benchmarks for code generation and debugging.<br>
+  [[McEval](https://mceval.github.io/)] [[code](https://github.com/MCEVAL/McEval)] [[MdEval](https://aclanthology.org/2026.findings-acl.1041/)]
 
 
 # 🔥 News
