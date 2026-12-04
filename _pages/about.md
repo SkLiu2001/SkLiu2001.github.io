@@ -22,6 +22,9 @@ Feel free to reach out via [email](mailto:Liusk@buaa.edu.cn) for collaboration o
 - **SWE-Crafter** · *NeurIPS 2026*<br>
   Scaling executable multilingual SWE data with meta-skill agents.
 
+- **SWE-Slim** · *AAAI 2027*<br>
+  Auditable trajectory quality scoring and budgeted data selection for SWE agents.
+
 - **Context as a Tool (CaT)** · *Findings of ACL 2026*<br>
   Context management for long-horizon SWE agents.<br>
   [[paper](https://aclanthology.org/2026.findings-acl.1032/)] [[arXiv](https://arxiv.org/abs/2512.22087)]
@@ -32,8 +35,8 @@ Feel free to reach out via [email](mailto:Liusk@buaa.edu.cn) for collaboration o
 
 
 # 🔥 News
+- *2026.12*: &nbsp;🎉 **SWE-Slim** is accepted to **AAAI 2027**!
 - *2026.09*: &nbsp;🎉 **SWE-Crafter** is accepted to **NeurIPS 2026**!
-- *2026.09*: &nbsp;**SWE-Slim** passes the Phase 1 review of **AAAI 2027**.
 - *2026.05*: &nbsp;🎉 **Context as a Tool** and **MdEval** are accepted to **Findings of ACL 2026**.
 - *2026.05*: &nbsp;🎉 **From Diagrams to Code** is accepted to **ICML 2026**.
 - *2026.03*: &nbsp;We release the [IQuest-Coder-V1](https://arxiv.org/abs/2603.16733) technical report.
@@ -52,14 +55,14 @@ Feel free to reach out via [email](mailto:Liusk@buaa.edu.cn) for collaboration o
   **<u>Shukai Liu</u>**, et al.<br>
   ***NeurIPS 2026***
 
+- **SWE-Slim: Not All Successful Trajectories Are Worth Learning From**<br>
+  **<u>Shukai Liu</u>**, et al.<br>
+  ***AAAI 2027***
+
 - **Context as a Tool: Context Management for Long-Horizon SWE-Agents**<br>
   **<u>Shukai Liu</u>**, Bo Jiang, Jian Yang, Yizhi Li, Jinyang Guo, Xianglong Liu, Bryan Dai<br>
   ***Findings of ACL 2026***<br>
   [[paper](https://aclanthology.org/2026.findings-acl.1032/)] [[arXiv](https://arxiv.org/abs/2512.22087)]
-
-- **SWE-Slim: Not All Successful Trajectories Are Worth Learning From**<br>
-  **<u>Shukai Liu</u>**, et al.<br>
-  ***Under review at AAAI 2027***
 
 - **HINT: Learning the Harness Protocol for Interface-Invariant SWE Agents**<br>
   **<u>Shukai Liu</u>**, et al.<br>
@@ -92,15 +95,15 @@ Feel free to reach out via [email](mailto:Liusk@buaa.edu.cn) for collaboration o
   ***Findings of ACL 2026***<br>
   [[paper](https://aclanthology.org/2026.findings-acl.796/)]
 
-- **MIRA: Mid-training Rubric Anchoring for Source-Aware Data Selection**<br>
-  Haowen Wang, Yaxin Du, Jian Yang, Jiajun Wu, **<u>Shukai Liu</u>**, Yuxuan Zhang, Pingjie Wang, Siheng Chen, Tuney Zheng, Ming Zhou, Xianglong Liu, Bryan Dai<br>
-  ***arXiv 2026***<br>
-  [[paper](https://arxiv.org/abs/2605.30288)]
-
 - **IQuest-Coder-V1 Technical Report**<br>
   Jian Yang, Wei Zhang, Shawn Guo, Zhengmao Ye, Lin Jing, **<u>Shark Liu</u>**, et al. (core contributor)<br>
   ***arXiv 2026***<br>
   [[paper](https://arxiv.org/abs/2603.16733)] [[model](https://huggingface.co/IQuestLab)]
+
+- **MIRA: Mid-training Rubric Anchoring for Source-Aware Data Selection**<br>
+  Haowen Wang, Yaxin Du, Jian Yang, Jiajun Wu, **<u>Shukai Liu</u>**, Yuxuan Zhang, Pingjie Wang, Siheng Chen, Tuney Zheng, Ming Zhou, Xianglong Liu, Bryan Dai<br>
+  ***arXiv 2026***<br>
+  [[paper](https://arxiv.org/abs/2605.30288)]
 
 - **From Code Foundation Models to Agents and Applications: A Comprehensive Survey and Practical Guide to Code Intelligence**<br>
   Jian Yang, Xianglong Liu, Weifeng Lv, Ken Deng, Shawn Guo, Lin Jing, Yizhi Li, **<u>Shark Liu</u>**, et al.<br>
@@ -121,7 +124,7 @@ Feel free to reach out via [email](mailto:Liusk@buaa.edu.cn) for collaboration o
 # 💻 Experience
 
 - *2025.09 - Present*, **IQuest Research**, Research Intern, Code LLM Post-training
-  - Core contributor to IQuest-Coder-V1 and IQuest-Q1 (open-sourced 320B-A15B MoE, 512K context), responsible for SWE capabilities across SWE-bench Verified / Multilingual / Pro and DeepSWE. IQuest-Q1 reaches **64.6** on DeepSWE v1.1, and IQuest-Coder-V1-40B-Loop reaches **76.2%** on SWE-bench Verified.
+  - Core contributor to IQuest-Coder-V1 and IQuest-Q1 (open-sourced 320B-A15B MoE, 512K context), responsible for SWE capabilities across SWE-bench Verified / Multilingual / Pro and DeepSWE. IQuest-Q1 reaches **64.6 / 80.3 / 57.5** on DeepSWE v1.1 / SWE-bench Multilingual / Pro, and IQuest-Coder-V1-40B-Loop reaches **76.2%** on SWE-bench Verified.
   - Built the SWE agentic evaluation system with anti-cheating detection, and multi-harness infrastructure (Claude Code, Codex, OpenCode, etc.) shared by evaluation, trajectory distillation and RL / MOPD training.
   - Worked on SWE instance synthesis, high-throughput trajectory distillation, SWE data cleaning, SFT and RL / MOPD training pipelines; synthesized part of the instances for Terminal-Bench 2.1.
 - *2025.01 - 2025.09*, **Alibaba Group**, Future Life Lab of Taobao & Tmall Group, Algorithm Intern
